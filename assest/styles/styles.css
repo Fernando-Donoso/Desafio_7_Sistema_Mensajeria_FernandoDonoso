@@ -1,0 +1,128 @@
+*{
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+.font-large {
+  font-size: 45px;
+}
+
+.font-medium {
+  font-size: 16px;
+  margin: 0;
+}
+
+.font-small {
+  font-size: 14px;
+}
+
+.font-xsmall {
+  font-size: 10px;
+}
+
+
+menu{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ccc;
+    width: 15%;
+  }
+
+.profile{
+    display: flex;
+    justify-content: start;
+    gap: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.profile-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profile-text h3,
+.profile-text p {
+    margin: 0;
+}
+
+.profile-icons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 40px;
+    align-items: center;
+}
+
+
+.avatar{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+
+.container-imagen-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 500px; 
+    height: 100vh; 
+    text-align: center;
+}
+
+.container-imagen-principal img{
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    height: auto;
+}
+
+
+
+.Tiny-thumbnail {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 20px;
+  object-fit: cover; 
+}
+
+
+.profile-buttons{
+    display: flex;
+    flex-direction: center;
+    justify-content: center;
+    padding: 20px; 
+    border-bottom: 1px solid #ccc;
+}
+
+
+.button-chat  {
+    display: flex;
+    justify-content: center;
+    padding: 20px; 
+}
+
+
+
+.btn-new-chat {
+    background-color: #A491D2; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+
